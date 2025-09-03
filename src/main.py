@@ -9,4 +9,6 @@ from src.preprocessors.grayscale_filter import apply_grayscale_filter
 
 def run():
     image = cv2.imread("./src/images/flower.jpeg")
-    print(apply_grayscale_filter(image))
+    gs_image = apply_grayscale_filter(image)
+    print(image.shape)
+    print(gs_image.shape)
