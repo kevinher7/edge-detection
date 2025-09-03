@@ -1,0 +1,26 @@
+[project]
+name = "edge-detection"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Kevin",email = "kevinhernem@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python (>=4.12.0.88,<5.0.0.0)"
+]
+
+[tool.poetry]
+packages = [
+    { include = "src" }
+]
+
+[tool.poetry.scripts]
+start = "src.main:run"
+
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
